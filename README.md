@@ -526,3 +526,5 @@ EDIS currently provides structured JSON logs with request IDs and the `GET /api/
 Tracing is opt-in and requires an API key and a tracing project name. Operation and model traces retain timings and selected metadata. The trace client hides inputs and outputs and replaces raw error text with a reference to the application logs.
 
 On ECS, inject `LANGSMITH_API_KEY` from AWS Secrets Manager. Set `LANGSMITH_TRACING=true` and use the Production environment's `tracer_session_name` as `LANGSMITH_PROJECT`. Set the region endpoint if required. [LangSmith compatibility settings](https://docs.langchain.com/langsmith/create-an-agent#configure-integrations-that-require-a-project-name) · [ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/secrets-envvar-secrets-manager.html)
+
+test
